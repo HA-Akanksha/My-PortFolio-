@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightcoral;
+    color: black;
+}
+
+header {
+    color: white;
+    background-color: violet;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
+}
+h1 {
+    margin-top: 2px;
+    font-size: 30px;
+    text-align: center;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: rgb(206, 39, 67);  
+}
+.hero{
+    padding: 50px 20px;
+    justify-content: center;
+    text-align: center;
+    background-color: palegreen;
+}
+.hero h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+section {
+    padding: 20px;
+    margin-bottom: 1100px;
+    margin: auto;
+}
+section h2 {
+    text-align: center;
+}
+section p{
+    text-align: center;
+    font-size: larger;
+}
+.skills-grid {
+    background: rgb(247, 166, 16);
+    gap: 20px;
+}
+.skill-card{
+    background: lightblue;
+    border-radius: 20px;
+    border: 2px solid black;
+    text-align: center;
+}
+.skill card:hover{
+    color: aquamarine;
+    box-shadow: 0px 8px 10px rgba(87,32,32,0.5);
+}
+.projects{
+    display: grid;
+    gap: 20px;
+}
+.project-card{
+    background: red;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+.project-card h2 {
+    margin-bottom: 10px;
+}
+.project-card:hover{
+    color: blanchedalmond;
+    box-shadow: 0px 8px 18px rgba(87,32,32,0.5);
+}
+footer{
+    background-color: chocolate;
+    color: cornsilk;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
